@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Bordure façon pellicule argentique : perforations en haut et en bas */
+.filmstrip-edge {
+  position: relative;
+}
+.filmstrip-edge::before,
+.filmstrip-edge::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background-image: radial-gradient(circle, rgba(242,236,221,0.55) 3px, transparent 3px);
+  background-size: 22px 14px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
+.filmstrip-edge::before {
+  top: 0;
+}
+.filmstrip-edge::after {
+  bottom: 0;
+}
+
+.frame-number {
+  font-family: 'IBM Plex Mono', monospace;
+  letter-spacing: 0.08em;
+}
+
+/* Focus visible clair, accessible sur fond sombre comme clair */
+:focus-visible {
+  outline: 2px solid #C43D2E;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

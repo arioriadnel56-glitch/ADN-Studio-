@@ -1,0 +1,28 @@
+{
+  "name": "adn-studio-server",
+  "version": "1.0.0",
+  "description": "ADN-Studio - Plateforme de livraison de photos pour studios photo",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "author": "ARIORI Adnel Adedeji Fulbert <arioriadnel56@gmail.com>",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "multer": "^2.0.1",
+    "sharp": "^0.33.5",
+    "archiver": "^7.0.1",
+    "nanoid": "^5.0.7",
+    "better-sqlite3": "^11.5.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

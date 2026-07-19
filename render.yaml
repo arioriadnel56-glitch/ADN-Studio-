@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: adn-studio
+    runtime: node
+    plan: starter
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_NAME
+        value: ARIORI Adnel
+      - key: ADMIN_ACCESS_CODE
+        sync: false
+      - key: MAX_UPLOAD_MB
+        value: "25"
+      - key: DEFAULT_COUNTRY_CODE
+        value: "229"
+      - key: STORAGE_DIR
+        value: /var/data/adn-studio
+    disk:
+      name: adn-studio-storage
+      mountPath: /var/data/adn-studio
+      sizeGB: 1

@@ -1,0 +1,16 @@
+{
+  "name": "adn-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ADN-Studio — Livraison de photos par lien, sans WhatsApp.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "setup": "npm run install:all && npm run build"
+  },
+  "author": "ARIORI Adnel Adedeji Fulbert <arioriadnel56@gmail.com>",
+  "license": "UNLICENSED"
+}
